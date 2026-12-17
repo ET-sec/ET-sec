@@ -27,7 +27,7 @@ I secure AI agent infrastructure and production cloud platforms: Zero Trust arch
 
 **[Cyber Squire](https://github.com/ET-sec/cyber-squire1)**: AI security platform. Multi-cloud security engineering reference running on Oracle Cloud behind Cloudflare Zero Trust. HashiCorp Vault sealed by a cloud KMS, Keycloak SSO, Teleport privileged access, Falco runtime detection, Vector log pipeline, Datadog monitoring, n8n SOAR, local inference on Ollama and Whisper. Terraform with remote locked state, OIDC-federated CI with no stored cloud keys, nightly drift detection, retention-locked backups with timed restore tests. Merge gates: Trivy, Semgrep, Gitleaks, OPA, Cosign, SBOM. 57 GRC documents mapped to NIST 800-53.
 
-**[Portfolio](https://et-sec.github.io/portfolio/)**: seven clickable architecture views of the platform: topology and flows, multi-cloud planes, threat model, identity and access, AI trust boundary, control layers, authorization boundary. Every box opens the controls behind it and the file that proves it.
+**[Portfolio](https://emmanueltigoue.com/)**: seven clickable architecture views of the platform: topology and flows, multi-cloud planes, threat model, identity and access, AI trust boundary, control layers, authorization boundary. Every box opens the controls behind it and the file that proves it.
 
 ## Education
 
@@ -37,6 +37,6 @@ A.S. in Business Administration, Dean's List
 
 ## Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00FF41?style=flat&logo=github&logoColor=black)](https://et-sec.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00FF41?style=flat&logo=github&logoColor=black)](https://emmanueltigoue.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-tigoue)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:etigoue@tigouetheory.com)
