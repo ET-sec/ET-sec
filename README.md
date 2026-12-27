@@ -1,17 +1,31 @@
 # Emmanuel Tigoue
 
-**AI Security Engineer | CISSP | SecurityX | CCNA | Security+**
+**AI Security Engineer | CISSP | SecurityX | CCNA | Security+**  
+Atlanta, GA
 
-I secure AI agent infrastructure and production cloud platforms: Zero Trust architecture, detection engineering, SOAR automation, Terraform, and the GRC documentation that proves the controls. Based in Atlanta.
+I build security controls for agentic systems and cloud infrastructure. The work runs from design through red team testing to policy and audit evidence.
+
+## Featured Work
+
+**[Knight](https://github.com/ET-sec/knight)** is an open source red team agent for authorized security testing. You sign the list of systems you may test, and a separate gate checks every tool call against that list before it runs.
+
+**[Cyber Squire](https://github.com/ET-sec/cyber-squire1)** is a multi-cloud security reference platform built on Oracle Cloud behind Cloudflare Zero Trust. The original AWS code is kept in the repo. CI uses OIDC with no stored cloud keys. Vault is sealed by a cloud KMS, Teleport handles just-in-time access, and Falco and Sigma rules feed Datadog and n8n playbooks. It comes with a GRC library mapped to NIST 800-53, threat models and incident response playbooks.
+
+**[Portfolio](https://emmanueltigoue.com/)** breaks Cyber Squire into seven architecture views, from network topology to the AI trust boundary. Click any box and it opens the config and the proof behind it.
 
 ## What I Build
 
-- **AI security:** threat modeling against OWASP Top 10 for LLM and MITRE ATLAS, prompt injection defense, LLM red teaming, model cards and guardrail configuration
-- **Zero Trust:** Cloudflare Zero Trust tunnels, Teleport privileged access with just-in-time grants, Keycloak SSO and RBAC
-- **Detection engineering:** Falco eBPF runtime detection, 17 Sigma rules, Datadog monitors and dashboards, SOAR playbooks in n8n
-- **DevSecOps:** Trivy, Semgrep, Gitleaks, OPA/Rego policy gates, Cosign image signing, SBOM generation, OIDC-federated CI with no stored cloud keys
-- **Infrastructure as code:** Terraform for Oracle Cloud and Cloudflare with remote locked state, nightly drift detection, 8 OPA policies, and the AWS generation kept in the repo
-- **GRC:** 57 documents: System Security Plan mapped to NIST 800-53, POA&M, 10 policies, 5 incident response playbooks, 6 threat modeling documents, AI governance policy and AI incident playbook, HIPAA, SOC 2, and ISO 27001 crosswalks
+**AI and agent guardrails:** a signed scope gate for red team agents (Knight), prompt injection defenses, LLM red teaming, and threat models mapped to OWASP Top 10 for LLM and MITRE ATLAS
+
+**Zero trust access:** Cloudflare Zero Trust tunnels, Keycloak SSO, and short-lived Teleport sessions
+
+**Runtime detection and response:** Falco eBPF and custom Sigma rules, with Vector carrying telemetry to Datadog alerts and SOAR playbooks in n8n
+
+**Credential-free CI/CD:** OIDC-federated GitHub Actions with no stored cloud keys, gated by Trivy, Semgrep, Gitleaks, OPA and Cosign image signing
+
+**Infrastructure as code:** Terraform for Oracle Cloud and Cloudflare with remote locked state, nightly drift checks and policy as code
+
+**Compliance and risk:** NIST 800-53 System Security Plans, POA&Ms, AI governance policy, and incident response playbooks mapped to the infrastructure code
 
 ## Certifications
 
@@ -22,12 +36,6 @@ I secure AI agent infrastructure and production cloud platforms: Zero Trust arch
 [`CompTIA Security+`](https://www.credly.com/badges/9277770f-fe46-481b-912d-caed05b03034)
 [`CompTIA Network+`](https://www.credly.com/badges/a92ce870-953e-49a0-ab8c-c929121e00e0)
 [`ISC2 CC`](https://www.credly.com/badges/3b1a8cb0-61b8-48c9-9f74-86db203e942d)
-
-## Current Projects
-
-**[Cyber Squire](https://github.com/ET-sec/cyber-squire1)**: AI security platform. Multi-cloud security engineering reference running on Oracle Cloud behind Cloudflare Zero Trust. HashiCorp Vault sealed by a cloud KMS, Keycloak SSO, Teleport privileged access, Falco runtime detection, Vector log pipeline, Datadog monitoring, n8n SOAR, local inference on Ollama and Whisper. Terraform with remote locked state, OIDC-federated CI with no stored cloud keys, nightly drift detection, retention-locked backups with timed restore tests. Merge gates: Trivy, Semgrep, Gitleaks, OPA, Cosign, SBOM. 57 GRC documents mapped to NIST 800-53.
-
-**[Portfolio](https://emmanueltigoue.com/)**: seven clickable architecture views of the platform: topology and flows, multi-cloud planes, threat model, identity and access, AI trust boundary, control layers, authorization boundary. Every box opens the controls behind it and the file that proves it.
 
 ## Education
 
