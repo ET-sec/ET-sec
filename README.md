@@ -1,9 +1,4 @@
-# Emmanuel Tigoue
-
-**AI Security Engineer | CISSP | SecurityX | CCNA | Security+**  
-Atlanta, GA
-
-I build security controls for agentic systems and cloud infrastructure. The work runs from design through red team testing to policy and audit evidence.
+**AI Security Engineer | CISSP | SecurityX | CCNA | Security+**
 
 ## Featured Work
 
